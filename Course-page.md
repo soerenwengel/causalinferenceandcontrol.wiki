@@ -1,6 +1,3 @@
-
-<br/><br/>
-
 Lectures are Mondays 10-12 and exercise classes are Wednesdays 10-12. Links to slides, exercise sheets, and assignments will be added to the table below at least one week in advance. Hand-in dates for assignments are also in the table (please e-mail assignments to Søren).
 
 All teaching will be in 3N27 in Kemicentrum on Naturvetarvägen 18 (entrance D, then go to the third floor). The only exception is May 8 where we will meet in a different room (to be announced).

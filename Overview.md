@@ -9,7 +9,7 @@ We will use Elements of Causal Inference as the main book for this course. The e
 |   |  |
 | ------------- | ------------- |
 | [**Week 1**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-1)  |  **Causal models** |
-| Monday 27/3  |   |
+| Monday 27/3  | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week1.pdf)  |
 | Wednesday 29/3  |   |
 | **Week 2**  |   |
 |  Monday 3/4 | no class (Easter)  |

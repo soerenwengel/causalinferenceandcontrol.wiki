@@ -4,6 +4,8 @@ All teaching will be in 3N27 in Kemicentrum on Naturvetarvägen 18 (entrance D, 
 
 We will use Elements of Causal Inference as the main book for this course. The e-book version is free and available [online](https://mitpress.mit.edu/9780262037310/elements-of-causal-inference/#:~:text=Elements%20of%20Causal%20Inference%20is,data%20to%20understand%20the%20world), see 'Read open access'. 
 
+The LTH course code is FRT295F.
+
 
 
 |   |  |

@@ -16,7 +16,7 @@ The LTH course code is FRT295F.
 | **Week 2**  |   |
 |  Monday 3/4 | no class (Easter)  |
 |  Wednesday 5/4 | no class (Easter)  |
-| **Week 3**  | **Causal models**  |
+| [**Week 3**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-3)  | **Causal models**  |
 |  Monday 10/4 |  no class (Easter) |
 | Wednesday 12/4  |  Q&A on [Zoom](https://lu-se.zoom.us/j/4478407046) |
 | Friday 14/4  | assignment 1 due  |

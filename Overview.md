@@ -11,8 +11,8 @@ The LTH course code is FRT295F.
 |   |  |
 | ------------- | ------------- |
 | [**Week 1**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-1)  |  **Causal models** |
-| Monday 27/3  | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week1.pdf), [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-1)  |
-| Wednesday 29/3  |   |
+| Monday 27/3  | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week1.pdf) |
+| Wednesday 29/3  | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-1)  |
 | **Week 2**  |   |
 |  Monday 3/4 | no class (Easter)  |
 |  Wednesday 5/4 | no class (Easter)  |
@@ -22,7 +22,7 @@ The LTH course code is FRT295F.
 | Friday 14/4  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment1.pdf) 1 due  |
 | **Week 4**  |  **Causal graphs** |
 |  Monday 17/4 | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week2.pdf)  |
-| Wednesday 19/4  |   |
+| Wednesday 19/4  | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-4)  |
 | **Week 5**  | **Do-calculus and identification**  |
 | Monday 24/4  |   |
 |  Wednesday 26/4 |   |

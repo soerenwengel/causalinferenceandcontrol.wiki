@@ -1,3 +1,3 @@
 Monday: This week is about causal identification and adjustment sets.
 
-Wednesday: Problem 6.64 (the Week 4-slides contain a sketch of the proof in the parent set case), Problem 6.65, and Problem 6.63 (Equation 6.13 in ECI is now an integral over z instead of a sum), all in ECI. If you have more time, revisit any exercises from Week 1 that you skipped. Søren will not attend the exercises class this week, but students are encouraged to meet in the regular room to discuss the problems.
+Wednesday: Problem 6.64 (the Week 4-slides contain a sketch of the proof in the parent set case), Problem 6.65, and Problem 6.63 (Equation 6.13 in ECI is now an integral over z instead of a sum), all in ECI. If you have more time, revisit any exercises from Week 1 that you skipped. Søren will not attend the exercise class this week, but students are encouraged to meet in the regular room to discuss the problems.

@@ -25,7 +25,7 @@ The LTH course code is FRT295F.
 | Wednesday 19/4  | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-4)  |
 | **Week 5**  | **Do-calculus and identification**  |
 | Monday 24/4  | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week5.pdf)  |
-|  Wednesday 26/4 |   |
+|  Wednesday 26/4 | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-5)  |
 | Friday 28/4  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment2.pdf) 2 due  |
 | **Week 6**  | **Potential outcomes**  |
 | Monday 1/5  |  no class (International Workers' Day) |

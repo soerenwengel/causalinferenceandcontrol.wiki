@@ -20,17 +20,17 @@ The LTH course code is FRT295F.
 |  Monday 10/4 |  no class (Easter) |
 | Wednesday 12/4  |  Q&A on [Zoom](https://lu-se.zoom.us/j/4478407046) |
 | Friday 14/4  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment1.pdf) 1 due  |
-| **Week 4**  |  **Causal graphs** |
+| **Week 4**  |  **Do-calculus and identification** |
 |  Monday 17/4 | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week4.pdf)  |
 | Wednesday 19/4  | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-4)  |
-| **Week 5**  | **Do-calculus and identification**  |
+| **Week 5**  |  **Causal structure learning** |
 | Monday 24/4  | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week5.pdf)  |
 |  Wednesday 26/4 | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-5)  |
 | Friday 28/4  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment2.pdf) 2 due  |
 | **Week 6**  | **Potential outcomes**  |
 | Monday 1/5  |  no class (International Workers' Day) |
 |  Wednesday 3/5 |   |
-| **Week 7**  | **Causal structure learning**  |
+| **Week 7**  |  **Conditional independence testing** |
 | Monday 8/5  |   |
 | Wednesday 10/5  |   |
 | Friday 12/5  | assignment 3 due  |

@@ -30,15 +30,15 @@ The LTH course code is FRT295F.
 | **Week 6**  | **Potential outcomes**  |
 | Monday 1/5  |  no class (International Workers' Day) |
 |  Wednesday 3/5 |   |
-| **Week 7**  |  **Conditional independence testing** |
+| **Week 7**  |  **Instrumental variables** |
 | Monday 8/5  |   |
 | Wednesday 10/5  |   |
 | Friday 12/5  | assignment 3 due  |
-| **Week 8**  |  **Instrumental variables** |
+| **Week 8**  |  **Time series** |
 |  Monday 15/5 |   |
 | Wednesday 17/5  |   |
 | Friday 19/5  | assignment 4 due  |
-| **Week 9**  | **Time series**  |
+| **Week 9**  | **Conditional independence testing**  |
 |  Monday 22/5 |   |
 | Wednesday 24/5  |   |
 

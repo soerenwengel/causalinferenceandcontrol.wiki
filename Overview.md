@@ -37,7 +37,7 @@ The LTH course code is FRT295F.
 | **Week 8**  |  **Time series** |
 |  Monday 15/5 |   |
 | Wednesday 17/5  |   |
-| Friday 19/5  | assignment 4 due  |
+| Friday 19/5  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment4.pdf) 4 due  |
 | **Week 9**  | **Conditional independence testing**  |
 |  Monday 22/5 |   |
 | Wednesday 24/5  |   |

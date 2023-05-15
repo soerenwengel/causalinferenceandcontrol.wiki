@@ -20,25 +20,25 @@ The LTH course code is FRT295F.
 |  Monday 10/4 |  no class (Easter) |
 | Wednesday 12/4  |  Q&A on [Zoom](https://lu-se.zoom.us/j/4478407046) |
 | Friday 14/4  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment1.pdf) 1 due  |
-| **Week 4**  |  **Do-calculus and identification** |
+| [**Week 4**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-4)  |  **Do-calculus and identification** |
 |  Monday 17/4 | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week4.pdf)  |
 | Wednesday 19/4  | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-4)  |
-| **Week 5**  |  **Causal structure learning** |
+| [**Week 5**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-5)  |  **Causal structure learning** |
 | Monday 24/4  | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week5.pdf)  |
 |  Wednesday 26/4 | [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-5)  |
 | Friday 28/4  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment2.pdf) 2 due  |
-| **Week 6**  | **Potential outcomes**  |
+| [**Week 6**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-6)  | **Potential outcomes**  |
 | Monday 1/5  |  no class (International Workers' Day) |
 |  Wednesday 3/5 | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week6.pdf)   |
-| **Week 7**  |  **Instrumental variables** |
+| [**Week 7**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-7)  |  **Instrumental variables** |
 | Monday 8/5  |  [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week7.pdf) |
 | Wednesday 10/5  |  (no class) |
 | Friday 12/5  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment3.pdf) 3 due (data set [1](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/granger1.csv), [2](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/granger2.csv), [3](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/granger3.csv))  |
-| **Week 8**  |  **Time series** |
+| [**Week 8**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-8)  |  **Time series** |
 |  Monday 15/5 | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week8.pdf)  |
 | Wednesday 17/5  |  [exercises](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-8) |
 | Friday 19/5  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment4.pdf) 4 due  |
-| **Week 9**  | **Conditional independence testing**  |
+| [**Week 9**](https://github.com/soerenwengel/causalinferenceandcontrol/wiki/Week-9)  | **Conditional independence testing**  |
 |  Monday 22/5 |   |
 | Wednesday 24/5  | (no class)  |
 

@@ -35,7 +35,7 @@ The LTH course code is FRT295F.
 | Wednesday 10/5  |  (no class) |
 | Friday 12/5  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment3.pdf) 3 due (data set [1](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/granger1.csv), [2](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/granger2.csv), [3](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/granger3.csv))  |
 | **Week 8**  |  **Time series** |
-|  Monday 15/5 |   |
+|  Monday 15/5 | [slides](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/week8.pdf)  |
 | Wednesday 17/5  |   |
 | Friday 19/5  | [assignment](https://github.com/soerenwengel/causalinferenceandcontrol/blob/main/assignment4.pdf) 4 due  |
 | **Week 9**  | **Conditional independence testing**  |

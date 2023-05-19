@@ -1,6 +1,6 @@
 Lectures are Mondays 10.15-12.00 and exercise classes are Wednesdays 10.15-12.00. Slides, exercise sheets, and assignments will be added to the corresponding week page at least one week in advance (links in the table below). Hand-in dates for assignments are also in the table (please e-mail assignments to Søren).
 
-All teaching will be in 3N27 in Kemicentrum on Naturvetarvägen 18 (entrance D, then go to the third floor). The only exceptions are May 8 where we will meet in the large conference room, room S1, on the same floor, and May 22 (location is to be announced).
+All teaching will be in 3N27 in Kemicentrum on Naturvetarvägen 18 (entrance D, then go to the third floor). The only exceptions are May 8 where we will meet in the large conference room, room S1, on the same floor, and May 22 where we will be in Room Y in Kemicentrum (level -1, take Entrance E and follow the corridor, see https://www.kc.lu.se/om/hitta/kartor-oever-kc/).
 
 We will use Elements of Causal Inference as the main book for this course. The e-book version is free and available [online](https://mitpress.mit.edu/9780262037310/elements-of-causal-inference/#:~:text=Elements%20of%20Causal%20Inference%20is,data%20to%20understand%20the%20world), see 'Read open access'. 
 
